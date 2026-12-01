@@ -129,6 +129,48 @@ redirect_from:
 <span class='anchor' id='-publications'></span>
 # 📝 Publications (Selected)
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/PSD.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Personalized Speculative Decoding for User-Adaptive Generation**
+
+Senhao Liu, Tongxu Wang, <span style="font-size: 1.2em;">**Chunyu Wei**</span><i class="fas fa-envelope corr-author" title="Corresponding author"></i>, Yueguo Chen.
+
+*AAAI Conference on Artificial Intelligence (**AAAI**), 2027.* <span style="color:blue">(CCF-A)</span>
+
+<div class="paper-abstract">Personalizing large language models to individual users requires capturing implicit user preferences while preserving factual accuracy. Existing approaches face a structural tension: retrieval-augmented methods cannot internalize implicit preferences, while parameter-efficient fine-tuning either incurs prohibitive per-user cost on large targets or sacrifices base capacity on small ones. We resolve this tension by repurposing speculative decoding, originally a lossless acceleration technique, to separate concerns across scales: a small per-user draft carries personalization, while a shared, unmodified target safeguards quality. Our method, <strong>Personalized Speculative Decoding (PSD)</strong>, realizes this through a dual-gated relaxed verifier whose distributional relaxation admits an exact λ·D<sub>TV</sub>(p,q) characterization, and a lightweight perception module that reads the target's hidden states to set a per-token coefficient λ<sub>k</sub>, granting more draft influence at positions with high predicted personalization relevance and stricter target verification elsewhere. Across seven LaMP tasks and two backbone families, PSD ranks first on the per-task Composite score in 12 of 14 (task × backbone) configurations and leads the runner-up by +0.17 in aggregate, while delivering a 1.86× wall-clock speedup at under 0.5% added FLOPs over vanilla speculative decoding.</div>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/SAGT.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Substructure-Aware Graph Tokenization for Large Language Models**
+
+Lijun Deng, <span style="font-size: 1.2em;">**Chunyu Wei**</span><i class="fas fa-envelope corr-author" title="Corresponding author"></i>, Haozhe Lin, Yueguo Chen.
+
+*AAAI Conference on Artificial Intelligence (**AAAI**), 2027.* <span style="color:blue">(CCF-A)</span>
+
+<div class="paper-abstract">Integrating graph-structured data with Large Language Models (LLMs) presents fundamental challenges due to the mismatch between graphs' non-Euclidean topology and LLMs' sequential token processing. Existing approaches either flatten graphs into text, destroying structural information, or use continuous embeddings that fail to preserve the discrete semantic boundaries of meaningful substructures. We propose Substructure-Aware Graph Tokenization (SAGT), a novel framework that bridges this gap through two key innovations. First, we introduce a discrete substructure tokenization method that employs learnable hierarchical pooling to automatically discover semantically meaningful subgraphs, which are then mapped to a discrete codebook via vector quantization, preserving the inherent discreteness of functional units (e.g., molecular groups) while enabling natural alignment with LLMs' token space. Second, we develop a topology-aware parameter injection mechanism that encodes inter-substructure relationships by generating graph-conditioned low-rank adaptations to LLMs' attention weights. This allows the model to internalize graph topology without disrupting its sequential processing paradigm. Extensive experiments demonstrate that SAGT significantly outperforms existing graph-LLM integration methods.</div>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/FreTA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Spectral Test-Time Adaptation for Multivariate Time Series Forecasting**
+
+Boshi Gao, Yianan Li, Yian Zha, Chenyu Jiang, <span style="font-size: 1.2em;">**Chunyu Wei**</span><i class="fas fa-envelope corr-author" title="Corresponding author"></i>, Xin Wang, Yueguo Chen.
+
+*AAAI Conference on Artificial Intelligence (**AAAI**), 2027.* <span style="color:blue">(CCF-A)</span>
+
+<div class="paper-abstract">Deep learning for time series forecasting (TSF) often suffers from performance degradation due to non-stationary distribution shifts. Existing Test-Time Adaptation (TTA) methods, typically limited to local time-domain affine transformations, face two fundamental challenges: (1) Spectral Entanglement, where structural shifts in trend and seasonality are intertwined with noise in the time domain, hindering effective calibration; and (2) Spatial Maladaptation, where channel-independent strategies overlook dynamic correlations among multivariate series. To address these limitations, we propose FreTA (Frequency-domain Test-Time Adapter), a novel parameter-efficient framework that adapts to distribution shifts via global spectral shaping. FreTA utilizes a Legendre Trend Adapter and a Spectrum Shaper to separately model low-order structural corrections and frequency-specific patterns. Furthermore, it incorporates a low-rank Spectral Cross-Variate Mixer to capture inter-channel dependencies while maintaining minimal overhead. Operating as a plug-and-play module, FreTA adapts frozen pre-trained models with negligible computational cost. Extensive experiments across 144 configurations show that FreTA reduces MSE by 9.70% on average over frozen backbones and consistently outperforms existing TSF-TTA baselines.</div>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/MCD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
