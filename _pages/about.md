@@ -129,6 +129,34 @@ redirect_from:
 <span class='anchor' id='-publications'></span>
 # 📝 Publications (Selected)
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/IMPRINT.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory**
+
+Yilin Zhang, <span style="font-size: 1.2em;">**Chunyu Wei**</span><i class="fas fa-envelope corr-author" title="Corresponding author"></i>, Yueguo Chen.
+
+*The International Conference on Learning Representations (**ICLR**), 2027.* <span style="color:blue">(CCF-A)</span>
+
+<div class="paper-abstract">Long-term memory systems for conversational agents differ in how they organize memory but share one retrieval primitive: dense embeddings ranked by cosine similarity. We argue that this primitive, not the memory structure, is the bottleneck, because personal recall hinges on rare user-specific identifiers whose exact identity mean pooling averages away. We reframe recall as <em>imprint-following</em>, where each rare token is a trace pointing back to its source session, and instantiate it in <strong>IMPRINT</strong>, whose single <em>Token Profile Table</em> serves as an IDF-weighted inverted index and drives an online consolidation pool, with no retrieval training, no LLM calls at indexing, and no GPU at query time. We prove that rarity-weighted exact matching keeps a separation margin independent of the retrieval-unit length, whereas the dense margin decays as <i>L</i><sup>−1/2</sup>; the same result explains why session-level sparse retrieval was dismissed by prior work. On LoCoMo (27 sessions) and LongMemEval (500 sessions), IMPRINT beats the strongest prior memory system by up to +15.8 Recall@3 and +3.9 QA-F1, outperforms dense retrieval under an identical pipeline, and produces the best answers on LoCoMo.</div>
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/RelAnchor.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Semantically Anchored Prompts for Relational Deep Learning**
+
+Yiming Liu, Hui Zhang, Hewen Zhang, <span style="font-size: 1.2em;">**Chunyu Wei**</span><i class="fas fa-envelope corr-author" title="Corresponding author"></i>, Yueguo Chen.
+
+*The International Conference on Learning Representations (**ICLR**), 2027.* <span style="color:blue">(CCF-A)</span>
+
+<div class="paper-abstract">Recent work injects GNN embeddings of relational databases into frozen large language models (LLMs) as soft prompts through a learned projection. We show that such prompts are semantically blind: the projection places them off the manifold of pre-trained token embeddings, so the LLM cannot tell a customer from a transaction and its world knowledge is never activated. We propose <strong>RelAnchor</strong>, which learns an assignment instead of a projection. Schema Anchoring embeds the database's table and column descriptions with the frozen input embedding layer, yielding an on-manifold anchor basis that spans exactly the semantics of the database. Adaptive Composition expresses each row as a row-specific convex mixture over these anchors, gated with its graph representation, so that every prompt preserves relational distinctions while staying anchored to named schema concepts near the manifold. We prove that anchoring costs at most <i>O</i>(1/√<i>k</i>) in prompt fidelity with <i>k</i> active anchors, governed by the LLM's Lipschitz constant on the compact on-manifold anchor hull rather than the unbounded ambient space. On RelBench, RelAnchor outperforms GNN-only baselines and the state-of-the-art graph-prompted LLM on the aggregate classification and regression metrics.</div>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/PSD.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
